@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="24506" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES" customObjectInstantitationMethod="direct">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="24506"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="PreferencesPane" customModule="system_monitor" customModuleProvider="target">
+            <connections>
+                <outlet property="intervalTextField" destination="m3g-O5-Ujw" id="oCU-ju-DPG"/>
+                <outlet property="styleSegmentedControl" destination="lLK-et-6S8" id="uGQ-J0-fEx"/>
+                <outlet property="view" destination="Hz6-mo-xeY" id="0bl-1N-x8E"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application" customClass="NSObject"/>
+        <customView id="Hz6-mo-xeY">
+            <rect key="frame" x="0.0" y="0.0" width="480" height="272"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+            <subviews>
+                <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" misplaced="YES" translatesAutoresizingMaskIntoConstraints="NO" id="5Vl-Fc-bPM">
+                    <rect key="frame" x="56" y="171" width="138" height="16"/>
+                    <textFieldCell key="cell" lineBreakMode="clipping" title="Refresh Interval (sec):" id="PyK-yg-EFm">
+                        <font key="font" usesAppearanceFont="YES"/>
+                        <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                    </textFieldCell>
+                </textField>
+                <textField verticalHuggingPriority="750" misplaced="YES" translatesAutoresizingMaskIntoConstraints="NO" id="m3g-O5-Ujw">
+                    <rect key="frame" x="200" y="168" width="96" height="21"/>
+                    <constraints>
+                        <constraint firstAttribute="width" constant="96" id="NtT-K8-TeH"/>
+                    </constraints>
+                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" borderStyle="bezel" drawsBackground="YES" id="CDH-VE-TgL">
+                        <font key="font" metaFont="system"/>
+                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                    </textFieldCell>
+                </textField>
+                <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" misplaced="YES" translatesAutoresizingMaskIntoConstraints="NO" id="KgT-7U-Ifb">
+                    <rect key="frame" x="108" y="135" width="86" height="16"/>
+                    <textFieldCell key="cell" lineBreakMode="clipping" title="Display Style:" id="Fdv-6B-AcP">
+                        <font key="font" metaFont="system"/>
+                        <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                    </textFieldCell>
+                </textField>
+                <segmentedControl verticalHuggingPriority="750" misplaced="YES" translatesAutoresizingMaskIntoConstraints="NO" id="lLK-et-6S8">
+                    <rect key="frame" x="198" y="131" width="105" height="24"/>
+                    <segmentedCell key="cell" borderStyle="border" alignment="left" style="rounded" trackingMode="selectOne" id="uc3-uA-6x3">
+                        <font key="font" metaFont="system"/>
+                        <segments>
+                            <segment label="Text" width="48"/>
+                            <segment label="Graph" width="48" selected="YES" tag="1"/>
+                        </segments>
+                    </segmentedCell>
+                    <connections>
+                        <action selector="didChangeStyle:" target="-2" id="j4J-8p-W4t"/>
+                    </connections>
+                </segmentedControl>
+            </subviews>
+            <constraints>
+                <constraint firstItem="lLK-et-6S8" firstAttribute="leading" secondItem="KgT-7U-Ifb" secondAttribute="trailing" constant="8" symbolic="YES" id="28z-Uf-ZYb"/>
+                <constraint firstItem="KgT-7U-Ifb" firstAttribute="centerY" secondItem="lLK-et-6S8" secondAttribute="centerY" id="554-vB-cKL"/>
+                <constraint firstItem="m3g-O5-Ujw" firstAttribute="leading" secondItem="5Vl-Fc-bPM" secondAttribute="trailing" constant="8" symbolic="YES" id="A20-Fr-3LK"/>
+                <constraint firstItem="5Vl-Fc-bPM" firstAttribute="baseline" secondItem="m3g-O5-Ujw" secondAttribute="baseline" id="MhA-DB-xOK"/>
+                <constraint firstItem="lLK-et-6S8" firstAttribute="leading" secondItem="m3g-O5-Ujw" secondAttribute="leading" id="UDQ-vl-Xhj"/>
+                <constraint firstItem="5Vl-Fc-bPM" firstAttribute="leading" secondItem="Hz6-mo-xeY" secondAttribute="leading" constant="58" id="c5f-fa-Dyt"/>
+                <constraint firstItem="5Vl-Fc-bPM" firstAttribute="centerY" secondItem="Hz6-mo-xeY" secondAttribute="centerY" id="dQd-4o-Glx"/>
+                <constraint firstItem="lLK-et-6S8" firstAttribute="top" secondItem="m3g-O5-Ujw" secondAttribute="bottom" constant="14" id="qg6-Z5-cKr"/>
+            </constraints>
+            <point key="canvasLocation" x="139" y="154"/>
+        </customView>
+    </objects>
+</document>
